@@ -1,0 +1,6 @@
+{
+  "name": "ClearSpeak English",
+  "description": "A simple communicative English learning website with everyday lessons, audio phrasebooks, and interactive speaking quizzes, built for static deployment on Cloudflare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
